@@ -1,0 +1,168 @@
+:root {
+    --ball-width: 340px;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.layout {    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+}
+
+.layout__container {
+    position: relative;
+    width: 900px;
+    height: 600px;
+    overflow: hidden;
+    border: 10px solid #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.layout__img {
+    display: none;
+    position: absolute;
+    width: 400px;
+    opacity: 0.2;
+}
+
+/* estilos among us */
+
+.layout__body {
+    position: absolute;
+    top: 34px;
+    left: 322px;
+    width: 302px;
+    height: 397px;
+    background-color: #780A39;
+    border: 25px solid black;
+    border-bottom: 25px solid transparent;
+    border-radius: 40% 50% 2% 0% / 25% 55% 0% 0%;
+}
+
+.layout__body::before {
+    content: '';
+    position: absolute;
+    left: 23px;
+    top: 2px;
+    width: 218px;
+    height: 317px;
+    border-radius: 22%  55% 25% 35% / 20% 35% 35% 50%;
+    background-color: #BF1601;
+}
+
+.body__glasses {
+    position: absolute;
+    top: 45px;
+    left: 70px;
+    width: 220px;
+    height: 165px;
+    border: 25px solid black;
+    border-radius: 28% 43% 46% 40%;
+    background-color: #49646F;
+    overflow: hidden;
+}
+
+.body__glasses::after {
+    content: '';
+    position: absolute;
+    top: 11px;
+    left: 57px;
+    width: 90px;
+    height: 34px;
+    border-radius: 58% 51% 36% 33%;
+    background-color: white;
+    transform: rotate(5deg);
+}
+
+.body__glasses::before {
+    content: '';
+    position: absolute;
+    top: -7px;
+    left: 22px;
+    width: 155px;
+    height: 82px;
+    border-radius: 11% 0% 25% 45%;
+    background-color: #97C6DA;
+    transform: rotate(-5deg);
+}
+
+.body__foot-left {
+    position: absolute;
+    top: 349px;
+    left: -25px;
+    width: 140px;
+    height: 140px;    
+    background-color: #780A39;
+    border: 25px solid black;
+    border-top: 0px solid transparent;
+    border-radius: 0% 0% 45% 35%;
+}
+
+.body__foot-right {
+    position: absolute;
+    top: 335px;
+    left: 160px;
+    width: 120px;
+    height: 130px;    
+    background-color: #780A39;
+    border: 25px solid black;
+    border-top: 0px solid transparent;
+    border-radius: 0% 0% 45% 35%;
+    transform: rotate(-2.5deg);
+}
+
+.body__foot-right::before {
+    content: '';
+    position: absolute;
+    top: 10px;
+    right: 65px;
+    height: 30px;
+    width: 100px;
+    background-color: black;
+    border: 1px solid black;
+    border-radius: 30% 2% 80% 2%;
+    transform: rotate(1deg);
+}
+
+.body__foot-right::after {
+    content: '';
+    position: absolute;
+    bottom: 85px;
+    right: 50px;
+    height: 25px;
+    width: 105px;
+    background-color: #780A39;    
+    border-radius: 100%;    
+}
+
+.layout__backpack {
+    position: absolute;
+    top: 167px;
+    margin-left: -275px;
+    height: 275px;
+    width: 120px;
+    border-radius: 40%;
+    border: 25px solid black;
+    border-right: 0px solid transparent;
+    background-color: #780A39;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.layout__backpack::before {
+    content: '';
+    position: absolute;
+    width: 75px;
+    height: 45px;
+    background-color: #BF1601;
+    border-radius: 40%;
+}
+
+
